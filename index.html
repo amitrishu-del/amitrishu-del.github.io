@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Amit Singh, PhD</title>
-<meta name="description" content="Amit Singh, PhD. RF power electronics engineer at Lam Research, working on plasma sources for semiconductor etch. Career, research, software, games and photography.">
+<meta name="description" content="Amit Singh, PhD (Amit Kumar Singh): RF power electronics engineer at Lam Research and IEEE Senior Member, working on plasma sources for semiconductor etch. Career, patents, publications, software, games and photography.">
 <meta property="og:title" content="Amit Singh, PhD">
 <meta property="og:description" content="RF power electronics · Plasma · Simulation-driven design. Career, research, software, games and photography.">
 <link rel="canonical" href="https://amitrishu-del.github.io/">
@@ -22,6 +22,17 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Amit Singh","alternateName":"Amit Kumar Singh","honorificSuffix":"PhD",
+ "url":"https://amitrishu-del.github.io/","image":"https://amitrishu-del.github.io/assets/portrait.jpg",
+ "jobTitle":"Senior Member of Technical Staff, RF Engineering","worksFor":{"@type":"Organization","name":"Lam Research"},
+ "address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"},
+ "alumniOf":[{"@type":"CollegeOrUniversity","name":"National University of Singapore"},{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology (BHU) Varanasi"}],
+ "knowsAbout":["RF power electronics","Plasma sources","Semiconductor etch","Resonant converters","Ion energy control","Circuit simulation"],
+ "award":["Springer Theses Award 2017","DRDO Technology Group Award","IEEE IECON 2016 Best Session Presentation Award"],
+ "memberOf":{"@type":"Organization","name":"IEEE","description":"Senior Member"},
+ "sameAs":["https://www.linkedin.com/in/amitksinghnus/","https://scholar.google.com.sg/citations?user=wc_4waUAAAAJ","https://github.com/amitrishu-del","https://lenseandsensibility.com"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
@@ -268,11 +279,12 @@
   .sw-txt h3 { font-size: 30px; }
   .sw-txt p, .sw-row p { margin: 0; color: var(--ink-2); font-size: 16px; }
   .sw-row {
-    margin-top: 20px; display: grid; grid-template-columns: 88px minmax(0, 1fr) auto; gap: 24px; align-items: center; text-decoration: none;
+    margin-top: 16px; display: grid; grid-template-columns: 88px minmax(0, 1fr) auto; gap: 24px; align-items: center; text-decoration: none;
     background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; transition: transform .2s, box-shadow .2s, border-color .2s;
   }
   .sw-row img { width: 88px; height: 88px; border-radius: 22%; box-shadow: 0 8px 22px rgba(0,0,0,.15); }
   .sw-row h3 { margin: 4px 0 6px; }
+  .sw-row img.round { border-radius: 50%; box-shadow: 0 8px 22px rgba(20, 60, 70, .25); }
   .sw-row:hover .go::after, .sw-feature:hover .go::after { transform: translateX(3px); }
   .photo-feature {
     display: grid; grid-template-columns: 1.3fr 1fr; text-decoration: none; background: #141414; color: #f4efe6;
@@ -394,7 +406,7 @@
             Google Scholar</a>
         </div>
       </div>
-      <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Amit Singh" width="260" height="260">
+      <img class="portrait" src="assets/portrait.webp" alt="Portrait of Amit Singh" width="260" height="260">
     </div>
     <div class="wrap">
       <div class="stats reveal">
@@ -551,13 +563,14 @@
           <button class="more-btn" type="button" aria-expanded="false" data-more="Show all 7 patents" data-less="Show fewer">Show all 7 patents</button>
         </div>
         <div class="r-card reveal">
-          <h3>Selected publications</h3>
+          <h3>Selected publications <span class="n">6</span></h3>
           <ol class="r-list">
-            <li>A single-stage matrix based isolated three-phase AC-DC converter with novel current commutation<span class="pno">IEEE Trans. Transportation Electrification · 2016</span></li>
-            <li>A novel high output voltage DC-DC LLC resonant converter with symmetric voltage quadrupler rectifier for RF communications</li>
-            <li>A matrix based non-isolated three-phase AC-DC rectifier with large step-down voltage gain<span class="pno">IEEE Trans. Power Electronics · 2016</span></li>
-            <li>High voltage high frequency resonant DC-DC converter for electric propulsion for micro and nanosatellites</li>
-            <li>Analysis and design of SQR based high voltage LLC resonant DC-DC converter<span class="pno">IEEE Trans. Power Electronics · 2016</span></li>
+            <li><a class="pat" href="https://doi.org/10.1109/TTE.2016.2615811" target="_blank" rel="noopener">A single-stage matrix based isolated three-phase AC-DC converter with novel current commutation</a><span class="pno">IEEE Trans. Transportation Electrification · 2016 · 74 citations</span></li>
+            <li><a class="pat" href="https://doi.org/10.1109/TPEL.2014.2327077" target="_blank" rel="noopener">A novel load adaptive ZVS auxiliary circuit for PWM three-level DC-DC converters</a><span class="pno">IEEE Trans. Power Electronics · 2014 · 52 citations</span></li>
+            <li><a class="pat" href="https://doi.org/10.1109/TPEL.2016.2596842" target="_blank" rel="noopener">A matrix based non-isolated three-phase AC-DC rectifier with large step-down voltage gain</a><span class="pno">IEEE Trans. Power Electronics · 2016 · 41 citations</span></li>
+            <li><a class="pat" href="https://doi.org/10.1109/TPEL.2016.2596841" target="_blank" rel="noopener">Analysis and design of SQR based high voltage LLC resonant DC-DC converter</a><span class="pno">IEEE Trans. Power Electronics · 2016 · 37 citations</span></li>
+            <li><a class="pat" href="https://doi.org/10.1109/INTLEC.2014.6972212" target="_blank" rel="noopener">A novel high output voltage DC-DC LLC resonant converter with symmetric voltage quadrupler rectifier for RF communications</a><span class="pno">IEEE INTELEC · 2014</span></li>
+            <li><a class="pat" href="https://doi.org/10.1109/INTLEC.2014.6972196" target="_blank" rel="noopener">High voltage high frequency resonant DC-DC converter for electric propulsion for micro and nanosatellites</a><span class="pno">IEEE INTELEC · 2014</span></li>
           </ol>
           <div class="scholar-row"><a class="btn" href="https://scholar.google.com.sg/citations?user=wc_4waUAAAAJ&amp;hl=en" target="_blank" rel="noopener">All publications on Google Scholar →</a></div>
         </div>
@@ -599,7 +612,7 @@
         <p>Tools I wanted to exist, built in my own time.</p>
       </div>
       <a class="sw-feature reveal" href="https://amitrishu-del.github.io/xcircuitsim/" target="_blank" rel="noopener">
-        <div class="sw-shot"><img src="assets/shot-xcircuitsim.jpg" alt="Xcircuitsim schematic editor and waveform viewer" loading="lazy"></div>
+        <div class="sw-shot"><img src="assets/shot-xcircuitsim.webp" alt="Xcircuitsim schematic editor and waveform viewer" loading="lazy"></div>
         <div class="sw-txt">
           <span class="tag">macOS · Python · beta</span>
           <h3>Xcircuitsim</h3>
@@ -608,13 +621,22 @@
         </div>
       </a>
       <a class="sw-row reveal" href="https://amitrishu-del.github.io/bloom/" target="_blank" rel="noopener">
-        <img src="assets/bloom-icon.jpg" alt="Bloom Pomodoro app icon" loading="lazy">
+        <img src="assets/bloom-icon.webp" alt="Bloom Pomodoro app icon" loading="lazy">
         <div>
           <span class="tag">iPhone · App Store</span>
           <h3>Bloom Pomodoro</h3>
           <p>A calm focus timer where every finished session grows a flower. Bloom Pro adds a garden, more flowers and guided breathing with Apple Health.</p>
         </div>
         <span class="go">Learn more</span>
+      </a>
+      <a class="sw-row reveal" href="https://amitrishu-del.github.io/pause/" target="_blank" rel="noopener">
+        <img class="round" src="assets/pause-icon.webp" alt="Pause app: a large teal button reading I have an urge" loading="lazy">
+        <div>
+          <span class="tag">Web app · phone</span>
+          <h3>Pause</h3>
+          <p>A companion for resisting impulse buys: a 60-second breathing pause, a 48-hour cooling-off jar, and a 28-day no-buying detox.</p>
+        </div>
+        <span class="go">Open</span>
       </a>
     </div>
   </section>
@@ -629,35 +651,35 @@
       <div class="swipe-hint">Swipe to see all 8 →</div>
       <div class="cards games">
         <a class="card reveal" href="https://amitrishu-del.github.io/plasma-glow/" target="_blank" rel="noopener">
-          <div class="thumb"><img src="assets/shot-plasma-glow.jpg" alt="Plasma Glow: a glowing plasma globe with an oscilloscope" loading="lazy"></div>
+          <div class="thumb"><img src="assets/shot-plasma-glow.webp" alt="Plasma Glow: a glowing plasma globe with an oscilloscope" loading="lazy"></div>
           <div class="body"><span class="tag">Toy · physics</span><h3>Plasma Glow</h3><p>A plasma globe you can touch, with its own little oscilloscope.</p><span class="go">Play</span></div>
         </a>
         <a class="card reveal" href="https://amitrishu-del.github.io/flag-globe/" target="_blank" rel="noopener">
-          <div class="thumb"><img src="assets/shot-flag-globe.jpg" alt="Anant's Flag Globe: a spinning world map" loading="lazy"></div>
+          <div class="thumb"><img src="assets/shot-flag-globe.webp" alt="Anant's Flag Globe: a spinning world map" loading="lazy"></div>
           <div class="body"><span class="tag">Game · geography</span><h3>Anant's Flag Globe</h3><p>Spin the globe and collect all 242 flags.</p><span class="go">Play</span></div>
         </a>
         <a class="card reveal" href="https://amitrishu-del.github.io/yes-or-no/" target="_blank" rel="noopener">
-          <div class="thumb"><img src="assets/shot-yes-or-no.jpg" alt="Yes or No? game menu" loading="lazy"></div>
+          <div class="thumb"><img src="assets/shot-yes-or-no.webp" alt="Yes or No? game menu" loading="lazy"></div>
           <div class="body"><span class="tag">Game · for little ones</span><h3>Yes or No?</h3><p>A picture quiz: animals, food, colours, space and more.</p><span class="go">Play</span></div>
         </a>
         <a class="card reveal" href="https://amitrishu-del.github.io/easyform/" target="_blank" rel="noopener">
-          <div class="thumb icon ezdraw"><img src="assets/ezdraw-icon.png" alt="EzDraw app icon" loading="lazy"></div>
+          <div class="thumb icon ezdraw"><img src="assets/ezdraw-icon.webp" alt="EzDraw app icon" loading="lazy"></div>
           <div class="body"><span class="tag">App · iPad</span><h3>EzDraw</h3><p>A light, fast drawing board for Apple Pencil.</p><span class="go">Open</span></div>
         </a>
         <a class="card reveal" href="https://solar-system-explorer-amit.netlify.app/" target="_blank" rel="noopener">
-          <div class="thumb"><img src="assets/shot-solar-system.jpg" alt="Solar System Explorer: planets orbiting the Sun" loading="lazy"></div>
+          <div class="thumb"><img src="assets/shot-solar-system.webp" alt="Solar System Explorer: planets orbiting the Sun" loading="lazy"></div>
           <div class="body"><span class="tag">Explore · space</span><h3>Solar System Explorer</h3><p>Tap a planet to hear fun facts about it.</p><span class="go">Play</span></div>
         </a>
         <a class="card reveal" href="https://animal-explorer2-amit.netlify.app/" target="_blank" rel="noopener">
-          <div class="thumb"><img src="assets/shot-animal-explorer.jpg" alt="Animal Explorer: a grid of illustrated animals" loading="lazy"></div>
+          <div class="thumb"><img src="assets/shot-animal-explorer.webp" alt="Animal Explorer: a grid of illustrated animals" loading="lazy"></div>
           <div class="body"><span class="tag">Explore · animals</span><h3>Animal Explorer</h3><p>Tap an animal to meet it and hear all about it.</p><span class="go">Play</span></div>
         </a>
         <a class="card reveal" href="https://amitrishu-del.github.io/word-garden/" target="_blank" rel="noopener">
-          <div class="thumb"><img src="assets/shot-word-garden.jpg" alt="Word Garden: levels of reading words" loading="lazy"></div>
+          <div class="thumb"><img src="assets/shot-word-garden.webp" alt="Word Garden: levels of reading words" loading="lazy"></div>
           <div class="body"><span class="tag">Learn · reading</span><h3>Word Garden</h3><p>Early reading: every word learned plants a flower.</p><span class="go">Play</span></div>
         </a>
         <a class="card reveal" href="https://ghost-eating-candy.netlify.app/" target="_blank" rel="noopener">
-          <div class="thumb"><img src="assets/shot-ghost-candy.jpg" alt="Ghost Eats Candy: a picture puzzle" loading="lazy"></div>
+          <div class="thumb"><img src="assets/shot-ghost-candy.webp" alt="Ghost Eats Candy: a picture puzzle" loading="lazy"></div>
           <div class="body"><span class="tag">Puzzle</span><h3>Ghost Eats Candy</h3><p>A 4, 6 or 9 piece picture puzzle.</p><span class="go">Play</span></div>
         </a>
       </div>
@@ -673,9 +695,9 @@
       </div>
       <a class="photo-feature reveal" href="https://lenseandsensibility.com" target="_blank" rel="noopener">
         <div class="mosaic">
-          <img src="assets/photo-painted-stork.jpg" alt="Painted storks" loading="lazy">
-          <img src="assets/photo-leopard.jpg" alt="A leopard napping" loading="lazy">
-          <img src="assets/photo-toucan.jpg" alt="A toucan" loading="lazy">
+          <img src="assets/photo-painted-stork.webp" alt="Painted storks" loading="lazy">
+          <img src="assets/photo-leopard.webp" alt="A leopard napping" loading="lazy">
+          <img src="assets/photo-toucan.webp" alt="A toucan" loading="lazy">
         </div>
         <div class="txt">
           <span class="tag">lenseandsensibility.com</span>
